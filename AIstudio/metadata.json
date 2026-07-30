@@ -1,0 +1,6 @@
+{
+  "name": "Assistente TJR Trading SP500",
+  "description": "Assistente profissional de Day Trading do SP500 baseado na metodologia TJR e Smart Money Concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
